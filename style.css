@@ -1,0 +1,83 @@
+:root {
+  --light-bg: url("light.webp");
+  --dark-bg: url("dark.webp");
+}
+
+[class*="hope-ui-"] {
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+  background-attachment: fixed !important;
+  background-position-x: center !important;
+}
+
+.hope-ui-light { background-image: var(--light-bg) !important; }
+.hope-ui-dark { background-image: var(--dark-bg) !important; }
+
+/* 15% 透明度元素 */
+[class*="hope-ui-"] [id*="hope-select"],
+[class*="hope-ui-"] #modal-input,
+[class*="hope-ui-"] #search-input {
+  background-color: rgba(var(--rgb-bg), 0.15) !important;
+  backdrop-filter: blur(1px) !important;
+  -webkit-backdrop-filter: blur(1px) !important;
+}
+[class*="hope-ui-"] [id*="hope-modal-cl-"]:not([id$="--header"]):not([id*="--body"]),
+[class*="hope-ui-"] .hope-select__content {
+  background-color: rgba(var(--rgb-bg), 0.15) !important;
+  backdrop-filter: blur(3px) !important;
+  -webkit-backdrop-filter: blur(3px) !important;
+}
+
+/* 35% 透明度元素 */
+[class*="hope-ui-"] [id*="hope-menu-cl-"],
+[class*="hope-ui-"] [id*="hope-field-cl-"]:not([id$="-label"]),
+[class*="hope-ui-"] [id$="-trigger"],
+[class*="hope-ui-"] .obj-box,
+[class*="hope-ui-"] .hope-drawer__overlay,
+[class*="hope-ui-"] .left-toolbar,
+[class*="hope-ui-"] .hope-notification,
+[class*="hope-ui-"] pre,
+.hope-ui-light .hope-c-PJLV-igOZEoG-css,
+.hope-ui-dark .hope-c-PJLV-icYhHkW-css,
+.hope-ui-light .hope-c-PJLV-ikSuVsl-css,
+.hope-ui-dark .hope-c-PJLV-iiuDLME-css {
+  background-color: rgba(var(--rgb-bg), 0.35) !important;
+  backdrop-filter: blur(1px) !important;
+  -webkit-backdrop-filter: blur(1px) !important;
+}
+
+/* 65% 透明度元素 */
+[class*="hope-ui-"] .hope-c-PJLV-ieGWMbI-css,
+[class*="hope-ui-"] .aplayer-list-light,
+[class*="hope-ui-"] #audio-player {
+  background-color: rgba(var(--rgb-bg), 0.65) !important;
+}
+
+/* 100% 透明 */
+.header, .nav { background-color: transparent !important; }
+
+.hope-ui-light { --rgb-bg: 255, 255, 255; }
+.hope-ui-dark { --rgb-bg: 0, 0, 0; }
+
+/* 隐藏元素组 */
+.footer span,
+.footer a:nth-of-type(1),
+.aplayer-author,
+.aplayer-list-author,
+.hope-kbd,
+.hope-c-PJLV-iciJSBF-css,
+.hope-c-PJLV-ieESZju-css,
+.hope-c-PJLV-ikjnSaO-css div:nth-of-type(2),
+.hope-c-PJLV-ikjnSaO-css div:nth-of-type(7),
+.hope-c-PJLV-idKXllh-css > .hope-text,
+.hope-c-PJLV-igBgqqg-css > .hope-heading,
+.hope-c-PJLV-iiyTmEm-css > [id*="hope-menu-cl-"],
+.hope-c-PJLV-igiEgQu-css > [id*="hope-menu-cl-"] { 
+  display: none !important; 
+}
+
+/* 低栏左偏修复 */
+.center-toolbar {
+right: auto !important;
+left: 50% !important;
+}
